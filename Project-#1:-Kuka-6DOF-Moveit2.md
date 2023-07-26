@@ -25,9 +25,9 @@ This package contains KUKA robotic arm using ROS2 and Moveit2. It includes capab
     ```
     ros2 launch kuka_arm_pkg p1_c_moveit_kuka_arm.launch.py
     ```
-- Run the node to send custom goals using Movegroup Interface
+- Run the launch file to send custom goals using Movegroup Interface
     ```
-    ros2 run kuka_arm_pkg p1_b_moveit_drive
+    ros2 launch kuka_arm_pkg p1_d_moveit_node_controlling.launch.py
     ```
 ### Nodes
 - **p1_a_joint_trajectory_controller.cpp**:
